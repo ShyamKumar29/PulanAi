@@ -1,0 +1,11 @@
+﻿backend/.venv/
+backend/.data/
+backend/.pytest_cache/
+**/__pycache__/
+frontend/node_modules/
+demo-data/**/PulanAI_Outputs/
+.claude/
+.~lock.*
+~$*
+*.docx
+*.pdf

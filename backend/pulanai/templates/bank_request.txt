@@ -1,0 +1,27 @@
+To: The Nodal Officer, {bank}
+Subject: Cr. No. {cr_no}, {station} - request for KYC, statements, IP logs and debit freeze - a/c {account}
+
+Sir/Madam,
+
+A case in Cr. No. {cr_no} ({title}) is under investigation at {station}. Analysis of the statements received shows that the following credits reached a/c {account} ({holder}), held with your bank:
+
+{credit_lines}
+
+Under Section 94 of the Bharatiya Nagarik Suraksha Sanhita, 2023, you are requested to furnish the following for a/c {account}:
+  1. KYC documents and the account-opening form;
+  2. Mobile number and e-mail ID linked to the account;
+  3. Login and IP logs for internet and mobile banking from {period_from} to {period_to};
+  4. Complete certified statement of account from opening to date;
+  5. Beneficiary details for the following debits:
+
+{debit_lines}
+
+You are also requested to intimate the present balance and to place a debit freeze on the account under Section 106 of the BNSS, 2023, pending further orders.
+
+{io_name}
+{io_rank}
+{station}
+
+---
+Draft prepared from the case records. Check every line before sending.
+This document is a processed extract. Original files are preserved unaltered.

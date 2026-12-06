@@ -1,0 +1,15 @@
+[project]
+name = "pulanai"
+version = "0.1.0"
+description = "PulanAI demo slice: offline investigation assistant for CDR and bank-statement analysis"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi", "uvicorn", "pydantic", "bcrypt", "openpyxl", "psycopg[binary]", "pgserver", "psutil", "python-docx",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
